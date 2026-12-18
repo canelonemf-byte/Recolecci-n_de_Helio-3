@@ -1,6 +1,6 @@
-# helioatlas-helio3
+# Recolección_de_Helio-3
 
-# helioatlas-helio3  HelioAtlas: plano estratégico del Helio-3 y su recolección (regolito lunar vs. viento solar).  **Autor:** Lázaro López Paz · **Licencia:** Todos los derechos reservados · patente en trámite (ver `LICENSE`)
+# Recolección_de_Helio-3: plano estratégico del Helio-3 y su recolección (regolito lunar vs. viento solar).  **Autor:** Lázaro López Paz · **Licencia:** Todos los derechos reservados · patente en trámite (ver `LICENSE`)
 
 ## Autoría
 
