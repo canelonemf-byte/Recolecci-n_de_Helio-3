@@ -81,3 +81,14 @@ $0{,}250$ & $125$ & $-1{,}318565$ & $9{,}57\times 10^{-2}$ \\
 \end{table}
 
 Al acoplar la curva emp\'irica de desorci\'on t\'ermica de Apolo 11 \texttt{10084} ($50\%$ a $500\,^\circ\mathrm{C}$, $80\%$ a $700\,^\circ\mathrm{C}$, $95\%$ a $800\,^\circ\mathrm{C}$; \texttt{[HECHO]}) con un t\'ermino de coste energ\'etico proporcional al calentamiento, la temperatura \'optima de operaci\'on se estabiliza de forma robusta en $T_{\mathrm{opt}} = 800{,}0\,^\circ\mathrm{C}$ para pesos est\'andar $\alpha_{\mathrm{t\acute{e}rmico}} \in [0{,}10,\, 0{,}30]$.
+
+\subsection{Ahorro energ\'etico combinado, termodin\'amica de microondas, criogenia y viento solar en L1}
+
+\subsubsection{Ahorro energ\'etico: agitaci\'on en fr\'io y calentamiento residual}
+El dise\~no de referencia \texttt{Mark-III} calienta un flujo de $\dot{m}=157\,\mathrm{kg/s}$ de regolito cribado ($<100\,\mu\mathrm{m}$) desde $30\,^\circ\mathrm{C}$ hasta $700\,^\circ\mathrm{C}$, requiriendo $82{,}0\,\mathrm{MW}$ brutos o $12{,}3\,\mathrm{MW}$ netos con un $85\%$ de recuperaci\'on t\'ermica (\texttt{HPHX}). Al combinar la ruptura mec\'anica de nanoburbujas v\'itreas a temperatura ambiente (evidencia en \texttt{Chang'e-5 CE5C0400} y ensayos \texttt{HEAT} sobre simulante \texttt{JSC-1A}) con un calentamiento residual reducido a $400\,^\circ\mathrm{C}$ o $500\,^\circ\mathrm{C}$, la potencia neta requerida desciende a $6{,}79\,\mathrm{MW}$ (ahorro del $44{,}8\%$) y $8{,}63\,\mathrm{MW}$ (ahorro del $29{,}9\%$), respectivamente (\texttt{[MODELO]} sin descontar el consumo mec\'anico de agitaci\'on, a\'un \texttt{[NO\_CONFIRMADO]}).
+
+\subsubsection{Termodin\'amica del horno de microondas y separaci\'on criog\'enica}
+En los $8$ hornos microondas resonantes ($700\text{--}800\,^\circ\mathrm{C}$), la densidad de potencia disipada en el regolito sigue $q_{\mathrm{MW}} = \frac{1}{2}\omega\varepsilon_0\varepsilon''|\mathbf{E}_{\mathrm{loc}}|^2$ bajo el modelo de Debye $\varepsilon(\omega)=\varepsilon_\infty+(\varepsilon_s-\varepsilon_\infty)/(1+i\omega\tau)$, acoplada al balance neto $\dot{Q}_{\mathrm{neta}}=(1-\eta_{\mathrm{rec}})\dot{m}c_{p,\mathrm{ef}}\Delta T$. Posteriormente, la destilaci\'on fraccionada por debajo de $2{,}17\,\mathrm{K}$ aprovecha la superfluidez del $^4\mathrm{He}$ y la diferencia logar\'itmica de presiones de vapor $\ln(P_3/P_4) \approx -(\Delta H_{\mathrm{vap},3}-\Delta H_{\mathrm{vap},4})/(R_{\mathrm{gas}}T)+C$.
+
+\subsubsection{Acoplamiento del viento solar en el punto L1}
+En L1 ($1{,}5\times 10^6\,\mathrm{km}$), las bobinas superconductoras separan los iones $^3\mathrm{He}^{2+}$ y $^4\mathrm{He}^{2+}$ de los protones por rigidez magn\'etica $R=p/q=B\rho$ hacia el convertidor directo \texttt{TWDEC}, donde la expansi\'on por carga espacial se mitiga mediante inyectores de electrones $\mathrm{LaB}_6$ y enfoque magn\'etico intenso (\texttt{[MODELO]}/\texttt{[HIP\'OTESIS]}, TRL $2\text{--}4$).
