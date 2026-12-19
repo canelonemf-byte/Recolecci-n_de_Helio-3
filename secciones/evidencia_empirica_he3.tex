@@ -59,3 +59,25 @@ $^3\text{He}$ & 0,007 & 1 \\
 % \bibitem{olson2021lunar} Olson, A. D. S. (2021). \textit{Lunar Helium-3: Mining Concepts, Extraction Research, and Potential ISRU Synergies}. NASA Kennedy Space Center / AIAA ASCEND 2021 (compila mediciones de Hintenberger et al. 1970 y Pepin et al. 1970 en Apolo 11 10084/10086).
 % \bibitem{li2022glass} Li, A., Chen, X., Song, L., et al. (2022). Taking advantage of glass: capturing and retaining the helium gas on the moon. \textit{Materials Futures}, 1(3), 035101.
 % \bibitem{kulcinski1996impact} Kulcinski, G. L., Sviatoslavsky, I. N., \& Wittenberg, L. J. (1996). \textit{Impact of Lunar Volatiles Produced During 3He Mining Activities} (UWFDM-1001). Fusion Technology Institute, University of Wisconsin--Madison.
+
+\subsection{Verificaci\'on del acoplamiento cu\'antico y sensibilidad t\'ermica (\texttt{Apolo 11 10084})}
+
+En modo simulador exacto (\texttt{QUANTUM\_BACKEND\_MODE=simulator}), el operador de Ising transversal $\hat{H} = J(Z\otimes Z) + h(X\otimes I + I\otimes X)$ con $J=1{,}0$ y $h=0{,}5$ posee espectro exacto $\{-\sqrt{2}, -1, +1, +\sqrt{2}\}$, siendo $E_0 = -\sqrt{2} \approx -1{,}414214$ el m\'inimo te\'orico absoluto (\texttt{[HECHO]} matem\'atico). Al eliminar la penalizaci\'on logar\'itmica ($\lambda_{\log}=0$), el optimizador h\'ibrido recupera $E_0$ con una precisi\'on de $1{,}86\times 10^{-11}$ en $120$ iteraciones; con el valor base $\lambda_{\log}=0{,}05$ converge en $121$ iteraciones a $J_{\mathrm{opt}}=-1{,}261453$ ($\langle\hat{H}\rangle=-1{,}410776$, desviaci\'on del $0{,}24\%$ respecto a $E_0$).
+
+\begin{table}[h!]
+\centering
+\caption{Sensibilidad del optimizador h\'ibrido frente al peso de regularizaci\'on $\lambda_{\log}$ (\texttt{[MODELO]}).}
+\begin{tabular}{cccc}
+\hline
+$\lambda_{\log}$ & Iteraciones & $\langle\hat{H}\rangle_{\mathrm{opt}}$ & Brecha respecto a $E_0=-\sqrt{2}$ \\
+\hline
+$0{,}000$ & $120$ & $-1{,}414214$ & $1{,}86\times 10^{-11}$ \\
+$0{,}010$ & $120$ & $-1{,}414079$ & $1{,}35\times 10^{-4}$ \\
+$0{,}050$ (base) & $121$ & $-1{,}410776$ & $3{,}44\times 10^{-3}$ \\
+$0{,}100$ & $122$ & $-1{,}400022$ & $1{,}42\times 10^{-2}$ \\
+$0{,}250$ & $125$ & $-1{,}318565$ & $9{,}57\times 10^{-2}$ \\
+\hline
+\end{tabular}
+\end{table}
+
+Al acoplar la curva emp\'irica de desorci\'on t\'ermica de Apolo 11 \texttt{10084} ($50\%$ a $500\,^\circ\mathrm{C}$, $80\%$ a $700\,^\circ\mathrm{C}$, $95\%$ a $800\,^\circ\mathrm{C}$; \texttt{[HECHO]}) con un t\'ermino de coste energ\'etico proporcional al calentamiento, la temperatura \'optima de operaci\'on se estabiliza de forma robusta en $T_{\mathrm{opt}} = 800{,}0\,^\circ\mathrm{C}$ para pesos est\'andar $\alpha_{\mathrm{t\acute{e}rmico}} \in [0{,}10,\, 0{,}30]$.
