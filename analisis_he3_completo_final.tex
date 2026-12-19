@@ -86,7 +86,7 @@ Robótica & Excavadoras autónomas (SILT) & 20 & Regolito polar \\
  & Clasificadores electrostáticos & 15 & Partículas < \SI{100}{\micro\metre} \\
  & Robots de ensamblaje pesado & 30 & Fabricación aditiva \\
 Procesamiento & Hornos microondas resonantes & 8 & Calentamiento selectivo \\
- & Sist. criogénicos (dilución ³He-⁴He) & 6 & < \SI{50}{\milli\kelvin} \\
+ & Sist. criogénicos (dilución ³He-\ensuremath{^4}He) & 6 & < \SI{50}{\milli\kelvin} \\
  & Destiladores fraccionados & 4 & Purificación isotópica \\
 Energía & Paneles solares desplegables & 50 & \SI{100}{\kilo\watt} pico \\
  & Reactores Kilopower (\SI{10}{\kilo\watt}) & 8 & Operación nocturna \\
@@ -167,7 +167,7 @@ Para decidir la estrategia de recolección a largo plazo, es esencial contrastar
 \addlinespace
 \textbf{Masa a procesar por kg de ³He} & \(\sim \SI{10^{8}}{\tonne}\) de regolito (asumiendo una eficiencia de extracción del \SI{10}{\percent}). & Captura directa de iones; la masa a procesar es esencialmente la del plasma incidente sobre el área efectiva del colector. \\
 \addlinespace
-\textbf{Pureza isotópica} & Mezclado con ⁴He y otros volátiles; requiere destilación fraccionada criogénica. & Alta pureza desde el origen, pero necesita separación del ⁴He (relación ³He/⁴He en viento solar \(\sim \num{4e-4}\)). \\
+\textbf{Pureza isotópica} & Mezclado con \ensuremath{^4}He y otros volátiles; requiere destilación fraccionada criogénica. & Alta pureza desde el origen, pero necesita separación del \ensuremath{^4}He (relación ³He/\ensuremath{^4}He en viento solar \(\sim \num{4e-4}\)). \\
 \addlinespace
 \textbf{TRL del sistema de recolección} & 4--5 (validado en laboratorio y simuladores lunares). & 2--3 (lentes magnéticas, concepto teórico; TWDEC en TRL 3--4). \\
 \addlinespace
@@ -188,7 +188,7 @@ Para decidir la estrategia de recolección a largo plazo, es esencial contrastar
 \label{tab:comparativa}
 \end{table}
 \subsection{Arquitectura de una trampa de viento solar en L1}
-La captura de ³He del viento solar se basa en un campo magnético dipolar o cuadrupolar generado por bobinas superconductoras. El viento solar, compuesto principalmente por protones y una pequeña fracción de iones de helio (³He²⁺ y ⁴He²⁺), es desviado selectivamente: los iones de helio, al tener mayor rigidez magnética, se concentran en regiones del campo donde son recolectados por una lámina de material poroso o directamente enfocados hacia una unidad TWDEC (Travelling Wave Direct Energy Converter). Una vez capturados, los iones se neutralizan y se someten a un proceso de separación isotópica por destilación criogénica, aprovechando las distintas presiones de vapor de ³He y ⁴He por debajo de \SI{2.17}{\kelvin}. Todo el sistema se sitúa en el punto de Lagrange L1, a \SI{1.5e6}{\kilo\metre} de la Tierra, donde el viento solar no está perturbado por la magnetosfera terrestre.
+La captura de ³He del viento solar se basa en un campo magnético dipolar o cuadrupolar generado por bobinas superconductoras. El viento solar, compuesto principalmente por protones y una pequeña fracción de iones de helio (³He²⁺ y \ensuremath{^4}He²⁺), es desviado selectivamente: los iones de helio, al tener mayor rigidez magnética, se concentran en regiones del campo donde son recolectados por una lámina de material poroso o directamente enfocados hacia una unidad TWDEC (Travelling Wave Direct Energy Converter). Una vez capturados, los iones se neutralizan y se someten a un proceso de separación isotópica por destilación criogénica, aprovechando las distintas presiones de vapor de ³He y \ensuremath{^4}He por debajo de \SI{2.17}{\kelvin}. Todo el sistema se sitúa en el punto de Lagrange L1, a \SI{1.5e6}{\kilo\metre} de la Tierra, donde el viento solar no está perturbado por la magnetosfera terrestre.
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}[
@@ -222,7 +222,7 @@ La captura de ³He del viento solar se basa en un campo magnético dipolar o cua
 \node at (3.3, 0) {TWDEC};
 \draw[->] (3.8, 0) -- (4.5, 0);
 \node at (4.8, 0.3) {³He puro};
-\node at (4.8, -0.3) {⁴He};
+\node at (4.8, -0.3) {\ensuremath{^4}He};
 \end{tikzpicture}
 \caption{Esquema conceptual del sistema de captura de viento solar en L1. Los iones de helio son desviados por un campo magnético hacia una lámina colectora y posteriormente procesados mediante conversión directa de energía (TWDEC) y separación criogénica.}
 \label{fig:L1_trap}
