@@ -60,3 +60,19 @@ def magnetic_rigidity(momentum_kg_m_s: float, charge_c: float = Q_HE3_2PLUS) -> 
     if charge_c <= 0.0:
         raise ValueError("La carga debe ser positiva.")
     return float(momentum_kg_m_s / charge_c)
+
+
+def apollo_10084_thermal_release_fraction(temperature_c: float) -> float:
+    """Fraccion acumulada de 3He liberada por desorcion termica en muestra Apolo 11 10084 [HECHO].
+
+    Puntos experimentales de referencia (Pepin et al. 1970; Olson, NASA KSC 2021):
+    - 20 C  -> 0.00
+    - 500 C -> 0.50
+    - 700 C -> 0.80
+    - 800 C -> 0.95
+    """
+    if temperature_c < -273.15:
+        raise ValueError("La temperatura no puede ser inferior al cero absoluto.")
+    temps = np.array([20.0, 500.0, 700.0, 800.0, 1200.0], dtype=float)
+    fracs = np.array([0.00, 0.50, 0.80, 0.95, 1.00], dtype=float)
+    return float(np.interp(temperature_c, temps, fracs))
