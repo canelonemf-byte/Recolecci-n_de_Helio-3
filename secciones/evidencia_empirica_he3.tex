@@ -1,0 +1,61 @@
+\section{Evidencia Emp\'irica en Muestras Lunares y Par\'ametros de Dise\~no}
+\label{sec:evidencia_empirica}
+
+Para garantizar la trazabilidad num\'erica entre el c\'odigo de simulaci\'on (\texttt{datos\_pendientes.yaml}) y el an\'alisis estrat\'egico, se distinguen expl\'icitamente los datos experimentales consolidados (\textbf{[HECHO]}) de los par\'ametros de dise\~no del sistema (\textbf{[MODELO]}).
+
+\subsection{Concentraci\'on de $^3$He y Beneficio Granulom\'etrico (Apolo 11)}
+Las mediciones de laboratorio sobre la muestra de referencia \textbf{Apolo 11 10084} arrojan una concentraci\'on promedio de \textbf{11,8~ppb} en masa de $^3$He, dentro de un rango observado de \textbf{9,22--17,9~ppb}~\cite{olson2021lunar}. El helio implantado por el viento solar (a profundidades t\'ipicas de $\sim$26~nm para $^3$He a 1~keV/uma) se retiene preferentemente en minerales ricos en $\text{TiO}_2$ como la ilmenita ($\text{FeTiO}_3$), concentr\'andose aproximadamente en un \textbf{88--90\,\%} dentro de la fracci\'on granulom\'etrica inferior a \textbf{100~$\mu$m}~\cite{olson2021lunar}.
+
+Este umbral granulom\'etrico justifica el cribado electrost\'atico previo al horno en la arquitectura de la Fase Lunar~1: frente al rango estrat\'egico general para regolito polar maduro (\textbf{1--15~ppb}, meta inicial de \textbf{10~kg/a\~no} en Fase~1~\textbf{[MODELO]}), el valor nominal emp\'irico de \textbf{11,8~ppb} queda fijado en \texttt{datos\_pendientes.yaml}.
+
+\subsection{Curva Experimental de Desorci\'on T\'ermica y Nanoburbujas en Chang'e-5}
+El calentamiento en vac\'io de la muestra \textbf{Apolo 11 10084}~\cite{olson2021lunar} establece la fracci\'on acumulada de $^3$He liberado en funci\'on de la temperatura (Tabla~\ref{tab:desorcion_apollo}). Para el punto operativo nominal de los hornos resonantes (700~$^\circ$C), se adopta la fracci\'on conservadora \textbf{$\eta_{\text{ext}} = 0{,}80$} en \texttt{datos\_pendientes.yaml} (frente al 86\,\% puntual de la curva).
+
+\begin{table}[h!]
+\centering
+\caption{Fracci\'on acumulada de $^3$He liberado por desorci\'on t\'ermica en vac\'io (Apolo 11, muestra 10084) y comparativa de extracci\'on mec\'anica.}
+\label{tab:desorcion_apollo}
+\begin{tabular}{llp{6.2cm}}
+\hline
+\textbf{M\'etodo / Muestra} & \textbf{Condici\'on} & \textbf{Fracci\'on liberada / Hallazgo [Nivel]} \\
+\hline
+Apolo 11 10084 (t\'ermico) & 500~$^\circ$C & 53\,\% ($\sim$50\,\% en s\'intesis) \textbf{[HECHO]} \\
+Apolo 11 10084 (t\'ermico) & 600~$^\circ$C & 75\,\% \textbf{[HECHO]} \\
+Apolo 11 10084 (t\'ermico) & 700~$^\circ$C & 86\,\% (nominal adoptado: 0,80) \textbf{[HECHO]} \\
+Apolo 11 10084 (t\'ermico) & 800~$^\circ$C & 95\,\% \textbf{[HECHO]} \\
+Apolo 11 10084 (t\'ermico) & 900--1000~$^\circ$C & 99--100\,\% \textbf{[HECHO]} \\
+Chang'e-5 (CE5C0400) & Temp. ambiente & Nanoburbujas (5--25~nm, 1--39~GPa) en capa v\'itrea de $\text{TiO}_2$ (40--50~nm) fracturables mec\'anicamente \textbf{[HECHO]}~\cite{li2022glass} \\
+Simulante JSC-1A (HEAT) & Agitaci\'on (1,5 / 9,0~g/s) & 70\,\% / 96\,\% de $^4$He implantado a temp. ambiente (requiere validaci\'on en regolito real) \textbf{[HECHO lab.]}~\cite{olson2021lunar} \\
+\hline
+\end{tabular}
+\end{table}
+
+El hallazgo de nanoburbujas en las muestras \textbf{Chang'e-5 (CE5C0400)}~\cite{li2022glass} demuestra que una fracci\'on significativa del helio no est\'a disuelta en la red cristalina sino atrapada en burbujas presurizadas dentro de la capa amorfa superficial de $\text{TiO}_2$. Esto abre una ruta h\'ibrida de fracturaci\'on mec\'anica a baja temperatura para reducir la demanda energ\'etica t\'ermica, aunque su escalado industrial en vac\'io lunar contin\'ua pendiente de demostraci\'on en entorno relevante.
+
+\subsection{Sinergia ISRU: Subproductos Vol\'atiles a 700~$^\circ$C}
+De acuerdo con el an\'alisis de vol\'atiles de la muestra \textbf{Apolo 11 10086.16} compilado en el informe \textbf{UWFDM-1001}~\cite{kulcinski1996impact}, el calentamiento del regolito a 700~$^\circ$C libera m\'as de 18.000~toneladas de compuestos vol\'atiles por cada tonelada de $^3$He extra\'ido (Tabla~\ref{tab:volatiles_isru}), habilitando el soporte vital y la producci\'on de propelentes \textit{in situ}.
+
+\begin{table}[h!]
+\centering
+\caption{Subproductos gaseosos liberados al calentar regolito lunar (Apolo 11 10086.16) a 700~$^\circ$C por cada kilogramo de $^3$He obtenido~\cite{kulcinski1996impact, olson2021lunar}.}
+\label{tab:volatiles_isru}
+\begin{tabular}{lcc}
+\hline
+\textbf{Especie vol\'atil} & \textbf{Masa por tonelada minada (g)} & \textbf{Masa por kg de $^3$He (kg)} \\
+\hline
+$\text{H}_2$ & 43 & 6.100 \\
+$\text{H}_2\text{O}$ & 23 & 3.300 \\
+$^4\text{He}$ & 22 & 3.100 \\
+$\text{CO}$ & 13,5 & 1.900 \\
+$\text{CO}_2$ & 12 & 1.700 \\
+$\text{CH}_4$ & 11 & 1.600 \\
+$\text{N}_2$ & 4,0 & 500 \\
+$^3\text{He}$ & 0,007 & 1 \\
+\hline
+\end{tabular}
+\end{table}
+
+% --- Entradas BibTeX / thebibliography recomendadas ---
+% \bibitem{olson2021lunar} Olson, A. D. S. (2021). \textit{Lunar Helium-3: Mining Concepts, Extraction Research, and Potential ISRU Synergies}. NASA Kennedy Space Center / AIAA ASCEND 2021 (compila mediciones de Hintenberger et al. 1970 y Pepin et al. 1970 en Apolo 11 10084/10086).
+% \bibitem{li2022glass} Li, A., Chen, X., Song, L., et al. (2022). Taking advantage of glass: capturing and retaining the helium gas on the moon. \textit{Materials Futures}, 1(3), 035101.
+% \bibitem{kulcinski1996impact} Kulcinski, G. L., Sviatoslavsky, I. N., \& Wittenberg, L. J. (1996). \textit{Impact of Lunar Volatiles Produced During 3He Mining Activities} (UWFDM-1001). Fusion Technology Institute, University of Wisconsin--Madison.

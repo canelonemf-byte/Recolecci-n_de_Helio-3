@@ -1,0 +1,20 @@
+variable,simbolo_latex,unidad_si_o_adim,estado_evidencia,valor_o_rango_simbolico,notas
+concentracion_regolito_he3,C_{He3},1,HECHO,1e-9..1.5e-8,Concentracion en regolito polar maduro (1-15 ppb en masa)
+flujo_viento_solar,n_{sw},m^-3,MODELO,4e6,Densidad tipica en L1 (~4 atomos/cm^3)
+masa_regolito_por_kg,M_{reg},kg,HECHO,1e8,Masa a 10 ppb por cada 1 kg de He-3 (100000 t; corrige errata 1.5e8 t)
+temperatura_horno_microondas,T_{horno},K,MODELO,973.15..1073.15,Rango termico selectivo (700-800 C)
+temperatura_destilacion_lambda,T_\lambda,K,HECHO,2.17,Punto lambda del He-4 para separacion isotopica
+temperatura_dilucion_cuantica,T_{dil},K,HECHO,0.05,Criogenia de dilucion (<50 mK; TRL 7-8)
+potencia_solar_lunar,P_{sol},W,MODELO,1e5,50 paneles solares desplegables (100 kW pico)
+potencia_kilopower_total,P_{nuc},W,MODELO,8e4,8 reactores Kilopower de 10 kW cada uno
+tamano_particula_clasificador,d_{part},m,MODELO,1e-4,Umbral de clasificacion electrostatica (<100 um)
+difusividad_efectiva,D_{eff},m^2*s^-1,MODELO,simbolico,Coeficiente de difusion efectiva en ilmenita/regolito
+energia_activacion_desorcion,E_a,J*mol^-1,NO_CONFIRMADO,NO_CONFIRMADO,Energia de activacion de desorcion termica de He-3 en ilmenita
+factor_preexponencial_arrhenius,D_0,m^2*s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Factor preexponencial de difusion en regolito lunar
+eficiencia_twdec,\eta_{TWDEC},1,NO_CONFIRMADO,NO_CONFIRMADO,Eficiencia cinetica en vacio del convertidor directo TWDEC (TRL 3-4)
+tasa_disipacion_lindblad,\gamma_k,s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Tasa de salto en ecuacion maestra de Lindblad
+peso_regularizacion_log,\lambda_{log},1,MODELO,simbolico,Penalizacion logaritmica adimensional >= 0
+numero_cubits,n_q,1,NO_CONFIRMADO,NO_CONFIRMADO,Numero de cubits utiles del backend cuantico fisico
+backend_cuantico_objetivo,B_{QPU},1,NO_CONFIRMADO,NO_CONFIRMADO,Hardware fisico objetivo (opera en modo simulator)
+disparos_por_evaluacion,N_{shots},1,NO_CONFIRMADO,NO_CONFIRMADO,Numero de disparos en hardware cuantico real
+sensibilidad_biosensor_rad,S_{bio},1,NO_CONFIRMADO,NO_CONFIRMADO,Parametro de dosimetria/biosensado in vitro no presente en fuentes He-3

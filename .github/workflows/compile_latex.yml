@@ -1,0 +1,36 @@
+name: Compilar PDF LaTeX
+
+on:
+  push:
+    branches: [ main, "feat/**" ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build_pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar TeX Live y paquetes necesarios
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            texlive-latex-base \
+            texlive-latex-recommended \
+            texlive-latex-extra \
+            texlive-science \
+            texlive-lang-spanish \
+            latexmk
+
+      - name: Compilar analisis_he3_completo_final.tex
+        run: |
+          latexmk -pdf -interaction=nonstopmode -halt-on-error analisis_he3_completo_final.tex
+
+      - name: Subir PDF generado como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: analisis_he3_completo_final_pdf
+          path: analisis_he3_completo_final.pdf

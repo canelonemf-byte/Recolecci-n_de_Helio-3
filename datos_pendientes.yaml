@@ -1,17 +1,16 @@
 masa_he3_objetivo_kg:
-  descripcion: masa de He-3 a obtener
+  descripcion: masa de He-3 a obtener (meta anual operativa Fase Lunar 1 [MODELO]: 5-10 kg/año)
   unidades: kg
-  valor: ''
+  valor: 10
 concentracion_he3_ppb_masa:
-  descripcion: concentración de He-3 en el regolito del emplazamiento (medida en muestras
-    Apolo/Chang'e o modelo)
+  descripcion: concentración de He-3 en el regolito del emplazamiento (promedio medido en muestra Apolo 11 10084 [HECHO]: 11.8 ppb, rango 9.22-17.9 ppb; ~88% en granos < 100 um)
   unidades: ppb en masa
-  valor: ''
+  valor: 11.8
 eficiencia_extraccion:
-  descripcion: fracción del He-3 liberada y recogida por el proceso térmico
+  descripcion: fracción del He-3 liberada y recogida por el proceso térmico (curva experimental Apolo 11 10084 [HECHO]: 0.50 a 500 C, 0.80 a 700 C, 0.95 a 800 C; ~80% a 700 C)
   unidades: fracción
-  valor: ''
+  valor: 0.80
 fuente_concentracion:
-  descripcion: referencia de la concentración usada
+  descripcion: referencia de la concentración y desorción térmica usadas
   unidades: texto
-  valor: ''
+  valor: 'Hintenberger et al. (1970) & Pepin et al. (1970), Apollo 11 10084 [11.8 ppb; 80% a 700 C, 95% a 800 C]; Li et al. (2022), Materials Futures 1 035101 [Chang E-5 CE5C0400]; Olson (2021), NASA KSC AIAA ASCEND'
