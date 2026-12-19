@@ -1,4 +1,4 @@
-# Autor: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: Todos los derechos reservados. Patente en trámite (ver LICENSE). Prohibido reproducir, distribuir o modificar sin permiso escrito del autor.
+# Autor: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: MIT (código; ver LICENSE).
 import pytest
 import he3
 from he3.pendientes import cargar, DatoPendiente, faltan

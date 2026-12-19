@@ -11,17 +11,12 @@ The year 2026 marks the dawn of the lunar economy, with Helium-3 (³He) position
 premier strategic resource of the 21st century. A s the fundamental fuel for clean, 
 high-efficiency nuclear fusion and the critical substrate for the next generation of quantum 
 computing, the acquisition of ³He is no longer a scientific curiosity but a matter of global 
-energy security. This document serves as a formal invention disclosure for a patent-pending 
+energy security. This document presents a 
 strategic framework, providing the architectural blueprint to transition from terrestrial scarcity 
 to extraterrestrial abundance.INVENTION D ISC LOSURE: STRA TEGIC  ³He A C QUISITION 
 A RC HITEC TUREIn ven to r:  Lázaro López PazLo catio n :  El Prat de Llobregat, B arcelona, 
-SpainD ate:  June 2, 2026C o p yright:  © 2026 Lázaro López Paz. A ll Rights Reserved.Legal 
-D isclaimer:  This document constitutes a protected invention disclosure. Total or partial 
-reproduction, distribution, or unauthorized use of the technical methodologies described 
-herein without the express written authorization of the holder is strictly prohibited. This 
-invention is subject to patent-pending status with established international priority as of 
-2026. The proprietary technical architectures and economic models contained within 
-represent high-value intellectual property.The following analysis bridges the legal and 
+SpainD ate:  June 2, 2026Copyright:  © 2026 Lázaro López Paz, with AI assistance (ORCID 0000-0001-8601-1963). License: 
+CC BY 4.0. HelioAtlas holds no granted or pending patent.The following analysis bridges the legal and 
 proprietary standing of this invention with the precise technical implementation required for 
 market dominance. 
 
@@ -204,6 +199,5 @@ from surface mining to orbital capture.
 mega-structure will increase production by two orders of magnitude, slashing costs to 
 $25,000/kg.Through this phased approach, Helium-3 will be transformed from a rare 
 scientific isotope into the  "Ultimate Fuel" —an abundant, clean commodity 
-powering the fusion-driven civilization of the next century.© 2026 Lázaro  Lóp ez Paz. 
-A ll Rights Reserved.Pro p iedad In telectual Pro tegida – Paten te en  Trámite 
+powering the fusion-driven civilization of the next century.© 2026 Lázaro López Paz, with AI assistance. CC BY 4.0. 
  

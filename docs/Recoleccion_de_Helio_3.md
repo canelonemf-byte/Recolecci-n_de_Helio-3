@@ -5,18 +5,17 @@
 An´alisis Comparativo: Recolecci´on de Helio-3 (³He)
 – Regolito Lunar vs. Viento Solar
 
-Documento de Invenci´on y Patente en Tr´amite
+Documento técnico-estratégico
 
-Inventado y patentado por:
+Autor:
 L´azaro L´opez Paz
 El Prat de Llobregat, Barcelona, Espa˜na
-© 2026 L´azaro L´opez Paz. Todos los derechos reservados.
+Con asistencia de IA · ORCID 0000-0001-8601-1963
+© 2026 L´azaro L´opez Paz. Licencia CC BY 4.0.
 
 2 de junio de 2026
 
-Aviso legal: Este documento constituye una divulgaci´on de invenci´on protegida.
-Queda prohibida la reproducci´on total o parcial sin autorizaci´on expresa del titular.
-Patente en tr´amite – Prioridad internacional 2026.
+Licencia: CC BY 4.0. HelioAtlas no tiene patente concedida ni en trámite.
 
 1. Resumen Ejecutivo
 
@@ -702,8 +701,7 @@ Referencias
 [1] Wittenberg, L. J. (1986). Non-terrestrial resources for helium-3 fusion power. Space Solar
 Power Review, 6(1), 63–79.
 
-Este documento y todas las estrategias, sistemas y diagramas contenidos en ´el son propiedad intelectual
-de L´azaro L´opez Paz.
-Patente en tr´amite – Todos los derechos reservados – 2 de junio de 2026
+L´azaro L´opez Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA.
+CC BY 4.0 – 2 de junio de 2026
 
 6

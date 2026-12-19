@@ -3,7 +3,7 @@
 Referencias (verificadas):
 Wittenberg L.J., Santarius J.F., Kulcinski G.L. (1986) Lunar Source of 3He for Commercial Fusion Power. Fusion Technology 10, 167-178. doi:10.13182/FST86-A24972
 
-Autor del código: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: Todos los derechos reservados. Patente en trámite (ver LICENSE). Prohibido reproducir, distribuir o modificar sin permiso escrito del autor.
+Autor del código: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA. ORCID 0000-0001-8601-1963. Licencia: MIT (código; ver LICENSE).
 """
 from .pendientes import cargar, dato
 
