@@ -1,4 +1,4 @@
-﻿"""Pruebas de sensibilidad de regularizacion (lambda_log) y acoplamiento termico Apolo 11 10084."""
+"""Pruebas de sensibilidad de regularizacion (lambda_log) y acoplamiento termico Apolo 11 10084."""
 from __future__ import annotations
 
 import math

@@ -1,4 +1,4 @@
-﻿"""Prueba unitaria de ahorro energetico: agitacion en frio + calentamiento residual (parametros Mark-III)."""
+"""Prueba unitaria de ahorro energetico: agitacion en frio + calentamiento residual (parametros Mark-III)."""
 from __future__ import annotations
 
 import unittest
