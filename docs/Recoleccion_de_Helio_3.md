@@ -15,7 +15,7 @@ Con asistencia de IA · ORCID 0000-0001-8601-1963
 
 2 de junio de 2026
 
-Licencia: CC BY 4.0. HelioAtlas no tiene patente concedida ni en trámite.
+Código: MIT · Documentación: CC BY 4.0 · Autoría: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA · ORCID 0000-0001-8601-1963.
 
 1. Resumen Ejecutivo
 

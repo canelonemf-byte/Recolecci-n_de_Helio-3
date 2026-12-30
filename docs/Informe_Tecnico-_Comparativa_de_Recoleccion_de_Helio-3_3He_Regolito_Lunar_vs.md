@@ -10,7 +10,7 @@ Líder: Interlune (Seattle) \+ socios (Vermeer, Astrolab, NASA).
 Proceso completo (Excavar → Clasificar → Extraer → Separar):  
 Excavación: Prototypes a escala real (SILT) procesan 100 toneladas/hora de regolito. Probados en Tierra y gravedad simulada (aviones Zero-G).  
 Clasificación: Centrífugas separan partículas finas (\<100 μm) donde está el ³He.  
-Extracción: Tecnología patentada de Interlune: 10 veces menos energía que el calentamiento tradicional (600-800 °C). Libera gases volátiles sin calentar todo el material.  
+Extracción: Tecnología de Interlune: 10 veces menos energía que el calentamiento tradicional (600-800 °C). Libera gases volátiles sin calentar todo el material.  
 Separación: Destilación criogénica a \<2 K.  
 Misiones y hitos 2026:  
 Cámara multiespectral en rover Astrolab FLIP (lanzamiento 2025-2026) para mapear concentraciones.  

@@ -1,14 +1,11 @@
 cff-version: 1.2.0
-message: "Si utiliza este trabajo, cítalo según este archivo. Elaborado por Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de inteligencia artificial. Sin afiliaciones institucionales. Licencia: MIT (código) y CC BY 4.0 (documentos)."
-title: "helioatlas-helio3"
-date-released: "2026-11-27"
+title: "Recolección de Helio-3"
+message: "Si utilizas este repositorio, por favor cítalo usando los metadatos siguientes. Código: MIT (LICENSE) · Documentación: CC BY 4.0 (LICENSE-DOCS) · Autoría: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA · ORCID 0000-0001-8601-1963."
 type: software
-license: "MIT"
-license-url: "https://github.com/canelonemf-byte/helioatlas-helio3/blob/main/LICENSE"
-repository-code: "https://github.com/canelonemf-byte/helioatlas-helio3"
 authors:
   - family-names: "López Paz"
     given-names: "Lázaro"
     orcid: "https://orcid.org/0000-0001-8601-1963"
-abstract: >-
-  Trabajo de Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de inteligencia artificial. ORCID: https://orcid.org/0000-0001-8601-1963. Sin afiliaciones institucionales. Licencia: MIT (código) y CC BY 4.0 (documentos).
+    affiliation: "El Prat de Llobregat, Barcelona, España"
+repository-code: "https://github.com/canelonemf-byte/Recolecci-n_de_Helio-3"
+license: MIT

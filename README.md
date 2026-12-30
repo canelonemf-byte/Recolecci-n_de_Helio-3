@@ -1,6 +1,6 @@
 # Recolección_de_Helio-3
 
-# Recolección_de_Helio-3: plano estratégico del Helio-3 y su recolección (regolito lunar vs. viento solar).  **Autor:** Lázaro López Paz · **Licencia:** MIT (código) · CC BY 4.0 (documentos) (ver `LICENSE`)
+# Recolección_de_Helio-3: plano estratégico del Helio-3 y su recolección (regolito lunar vs. viento solar).  **Autor:** Lázaro López Paz · **Licencia:** MIT (código) · CC BY 4.0 (documentos) (ver `LICENSE` y `LICENSE-DOCS`)
 
 ## Autoría
 
@@ -49,4 +49,7 @@ Archivos Python principales (revisar cada uno antes de ejecutar):
 
 ## Licencia
 
-Ver archivo `LICENSE` (o `LICENSE.md`) en la raíz. Documentación bajo CC BY 4.0 cuando aplique; código habitualmente MIT, salvo indicación contraria.
+Código: MIT · Documentación: CC BY 4.0 · Autoría: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA · ORCID 0000-0001-8601-1963.
+
+- Código: licencia MIT, archivo [`LICENSE`](LICENSE).
+- Documentación: licencia CC BY 4.0, archivo [`LICENSE-DOCS`](LICENSE-DOCS).

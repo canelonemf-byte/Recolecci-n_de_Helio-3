@@ -46,7 +46,7 @@ de  100 toneladas de regolito por hora .
 ●  Clasificación:  Sistemas de separación centrífuga que aislan partículas finas (<100 
 μm). Este paso es crítico, ya que el ³He se concentra preferencialmente en la 
 superficie de los granos más pequeños. 
-●  Extracción (Factor Habilitador):  La tecnología patentada de Interlune utiliza un 
+●  Extracción (Factor Habilitador):  La tecnología de Interlune utiliza un 
 proceso que requiere  10 veces menos energía  que los métodos térmicos 
 convencionales (600-800 °C ). Esta eficiencia energética es el factor que permite que 
 la planta piloto de 2029 sea logística y económicamente viable. 

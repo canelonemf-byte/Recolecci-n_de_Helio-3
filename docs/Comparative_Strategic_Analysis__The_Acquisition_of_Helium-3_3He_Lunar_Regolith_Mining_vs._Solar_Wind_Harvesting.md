@@ -16,7 +16,7 @@ strategic framework, providing the architectural blueprint to transition from te
 to extraterrestrial abundance.INVENTION D ISC LOSURE: STRA TEGIC  ³He A C QUISITION 
 A RC HITEC TUREIn ven to r:  Lázaro López PazLo catio n :  El Prat de Llobregat, B arcelona, 
 SpainD ate:  June 2, 2026Copyright:  © 2026 Lázaro López Paz, with AI assistance (ORCID 0000-0001-8601-1963). License: 
-CC BY 4.0. HelioAtlas holds no granted or pending patent.The following analysis bridges the legal and 
+CC BY 4.0. Código: MIT · Documentación: CC BY 4.0 · Autoría: Lázaro López Paz, El Prat de Llobregat, Barcelona, España, con asistencia de IA · ORCID 0000-0001-8601-1963.The following analysis bridges the legal and 
 proprietary standing of this invention with the precise technical implementation required for 
 market dominance. 
 
